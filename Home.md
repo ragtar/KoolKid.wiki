@@ -1,1 +1,1 @@
-Welcome to the KoolKid wiki!
+Welcome to the KoolKid 
